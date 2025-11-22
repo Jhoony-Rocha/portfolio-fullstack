@@ -1,0 +1,16 @@
+{
+    "title": "STAR 4 Engenharia",
+    "description": "Website institucional moderno para empresa de engenharia civil, com foco em conversao e SEO. Desenvolvido com Next.js 14 e design responsivo.",
+    "heroImageUrl": "https://star4engenharia.com.br/og-image.png",
+    "techStack": [
+        "Next.js",
+        "TypeScript",
+        "Tailwind CSS",
+        "Framer Motion",
+        "Vercel"
+    ],
+    "liveDemoUrl": "https://star4engenharia.com.br",
+    "sourceCodeUrl": "https://github.com/Jhoony-Rocha/star4-engenharia-site",
+    "completionDate": "2025-11-21",
+    "isFeatured": true
+}
