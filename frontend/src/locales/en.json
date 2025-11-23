@@ -1,0 +1,328 @@
+{
+    "nav": {
+        "home": "Home",
+        "about": "About",
+        "skills": "Skills",
+        "experience": "Experience",
+        "education": "Education",
+        "certifications": "Certifications",
+        "projects": "Projects",
+        "blog": "Blog",
+        "contact": "Contact"
+    },
+    "hero": {
+        "badge": "Full-Stack Developer",
+        "name": "Jhonatas Rocha",
+        "tagline": "Transforming ideas into scalable and innovative digital solutions",
+        "cta": {
+            "contact": "Get in Touch",
+            "cv": "Download CV"
+        }
+    },
+    "about": {
+        "title": "About",
+        "subtitle": "Me",
+        "description1": "Currently, I am a Development Analyst at DGMAX Interactive, where I contribute to the development of RESTful APIs and the implementation of microservices architecture using Spring WebFlux and R2DBC Repository.",
+        "description2": "My work focuses on process optimization for fintech platforms, ensuring scalability and low latency.",
+        "description3": "I am pursuing a Bachelor's degree in Computer Science at UNINOVE (expected Dec/2025). My skills include Angular for dynamic interfaces, Docker for infrastructure, and a continuous interest in scalable solutions.",
+        "stats": {
+            "experience": "Years of Experience",
+            "projects": "Completed Projects"
+        }
+    },
+    "skills": {
+        "title": "Technologies &",
+        "subtitle": "Tools",
+        "levels": {
+            "advanced": "Advanced",
+            "intermediate": "Intermediate"
+        }
+    },
+    "experience": {
+        "title": "Professional",
+        "subtitle": "Experience",
+        "companies": {
+            "dgmax": {
+                "role": "Development Analyst",
+                "period": "Mar 2024 - Present · 1 year and 9 months",
+                "description": "Development of RESTful APIs and implementation of microservices architecture using Spring WebFlux and R2DBC Repository. Focus on process optimization for fintech platforms, ensuring scalability and low latency."
+            },
+            "trevisan": {
+                "role": "IT Support Assistant",
+                "period": "Mar 2023 - Aug 2023 · 6 months",
+                "description": "Administration and maintenance of Windows and Linux operating systems, ensuring security and stability. Technical support for hardware and software, solving problems and optimizing IT infrastructure."
+            },
+            "locaweb": {
+                "role": "Support Analyst",
+                "period": "Jul 2020 - Jun 2022 · 2 years",
+                "description": "Resolution of tickets escalated by N1 analysts. Incident validation and efficient treatment. Access to Linux LDAP servers with sudo privileges for log verification. Filtering recurring problems for correction by SysAdmins and Developers."
+            }
+        }
+    },
+    "education": {
+        "title": "Education",
+        "items": {
+            "analysis": {
+                "degree": "Bachelor of Computer Science",
+                "institution": "UNINOVE",
+                "period": "2020 - Dec 2025",
+                "description": "Comprehensive training in computing fundamentals, algorithms, data structures, and software development."
+            }
+        }
+    },
+    "certifications": {
+        "badge": "Certifications",
+        "title": "Certifications &",
+        "subtitle": "Achievements",
+        "verify": "Verify Credential",
+        "items": {
+            "awsCloudPractitioner": {
+                "name": "AWS Certified Cloud Practitioner",
+                "issuer": "Amazon Web Services",
+                "date": "2024",
+                "credentialId": "AWS-CCP-2024",
+                "verificationUrl": "https://aws.amazon.com/verification"
+            },
+            "googleAnalytics": {
+                "name": "Google Analytics Certification",
+                "issuer": "Google",
+                "date": "2024",
+                "credentialId": "GA-2024",
+                "verificationUrl": "https://skillshop.exceedlms.com/student/catalog"
+            },
+            "docker": {
+                "name": "Docker Essentials",
+                "issuer": "Docker",
+                "date": "2023",
+                "credentialId": "DOCKER-2023",
+                "verificationUrl": "https://www.docker.com/certification"
+            }
+        }
+    },
+    "blog": {
+        "title": "Blog &",
+        "subtitle": "Articles",
+        "cta": "View All Articles",
+        "readTime": "min read",
+        "articles": {
+            "api": {
+                "title": "Optimizing APIs with Spring WebFlux",
+                "summary": "How to use reactive programming to build high-performance, low-latency APIs for fintechs.",
+                "category": "Backend"
+            },
+            "microservices": {
+                "title": "Scalable Microservices Architecture",
+                "summary": "Essential practices for implementing robust microservices using Spring Boot and Docker.",
+                "category": "Architecture"
+            },
+            "journey": {
+                "title": "Frontend Performance with Angular",
+                "summary": "Advanced optimization strategies, lazy loading, and state management with NgRx.",
+                "category": "Frontend"
+            }
+        }
+    },
+    "projects": {
+        "title": "Featured",
+        "subtitle": "Projects",
+        "viewDetails": "View Details",
+        "viewLive": "View Live Project",
+        "viewGithub": "View on GitHub",
+        "aboutProject": "About the Project",
+        "features": "Key Features",
+        "technologies": "Technologies Used",
+        "challenges": "Challenges",
+        "solutions": "Solutions",
+        "items": {
+            "star4": {
+                "title": "STAR 4 Engineering",
+                "description": "Modern institutional website with Next.js, responsive design and SEO optimized",
+                "fullDescription": "Complete institutional website developed for STAR 4 Engineering, a company specialized in engineering solutions. The project was built with focus on performance, SEO and user experience, using the most modern web technologies.",
+                "features": [
+                    "Responsive and mobile-first design",
+                    "Complete SEO optimization with meta tags and sitemap",
+                    "Google Analytics integration for metrics",
+                    "Functional contact form with validation",
+                    "Optimized image loading",
+                    "Performance score 95+ on Lighthouse"
+                ],
+                "challenges": "Create an institutional website that conveyed professionalism and trust, with excellent performance and SEO for better positioning in search engines.",
+                "solutions": "I used Next.js 14 with App Router for SSR and SSG, implemented automatic image optimizations, configured dynamic meta tags and integrated Google Analytics for conversion tracking.",
+                "screenshots": [
+                    "https://placehold.co/1200x630/0891b2/ffffff?text=STAR+4+Home",
+                    "https://placehold.co/1200x630/0891b2/ffffff?text=STAR+4+Services",
+                    "https://placehold.co/1200x630/0891b2/ffffff?text=STAR+4+Contact"
+                ],
+                "liveUrl": "https://star4engenharia.com.br",
+                "githubUrl": "",
+                "technologies": {
+                    "frontend": [
+                        "Next.js 14",
+                        "TypeScript",
+                        "Tailwind CSS",
+                        "Framer Motion"
+                    ],
+                    "backend": [],
+                    "devops": [
+                        "Vercel",
+                        "Google Analytics"
+                    ]
+                },
+                "cta": "View Project"
+            },
+            "portfolio": {
+                "title": "Full-Stack Portfolio",
+                "description": "Interactive portfolio with cinematic experience and Java Spring Boot backend",
+                "fullDescription": "Personal portfolio developed as a complete full-stack application, combining a modern and interactive frontend with Next.js and a robust backend in Java Spring Boot. The project demonstrates skills in both stacks and includes advanced features like intelligent chatbot and blog system.",
+                "features": [
+                    "Cinematic design with smooth animations",
+                    "Intelligent chatbot with fuzzy matching",
+                    "Blog system with dynamic pages",
+                    "Contact form integrated with backend",
+                    "Multi-language support (PT/EN)",
+                    "Light/dark mode with persistence",
+                    "Certifications section with verification"
+                ],
+                "challenges": "Create a portfolio that stood out visually while demonstrating advanced technical skills in frontend and backend, with focus on UX and performance.",
+                "solutions": "I implemented a unique design with scroll snap and animations in Framer Motion, developed a chatbot with fuzzy matching logic, integrated Java Spring Boot backend for the contact form and created a scalable blog system.",
+                "screenshots": [
+                    "https://placehold.co/1200x630/0891b2/ffffff?text=Portfolio+Hero",
+                    "https://placehold.co/1200x630/0891b2/ffffff?text=Portfolio+Projects",
+                    "https://placehold.co/1200x630/0891b2/ffffff?text=Portfolio+Blog"
+                ],
+                "liveUrl": "",
+                "githubUrl": "https://github.com/Jhoony-Rocha/portfolio-fullstack",
+                "technologies": {
+                    "frontend": [
+                        "Next.js 14",
+                        "TypeScript",
+                        "Tailwind CSS",
+                        "Framer Motion"
+                    ],
+                    "backend": [
+                        "Java 17",
+                        "Spring Boot 3.2",
+                        "PostgreSQL"
+                    ],
+                    "devops": [
+                        "Docker",
+                        "Vercel"
+                    ]
+                }
+            }
+        }
+    },
+    "contact": {
+        "title": "Let's Create Something",
+        "subtitle": "Amazing Together?",
+        "description": "Fill out the form below or get in touch via social media",
+        "form": {
+            "nameLabel": "Name",
+            "namePlaceholder": "Your Name",
+            "emailLabel": "Email",
+            "emailPlaceholder": "your@email.com",
+            "messageLabel": "Message",
+            "messagePlaceholder": "Your Message...",
+            "submit": "Send Message",
+            "sending": "Sending...",
+            "success": "Message sent successfully! I'll get back to you soon.",
+            "error": "Error sending message. Please try again."
+        },
+        "footer": "© 2025 Jhonatas Rocha. All rights reserved."
+    },
+    "chatbot": {
+        "greeting": "Hello! 👋 I'm Jhonatas' virtual assistant. Ask me about experience, technologies, projects or anything!",
+        "placeholder": "Type your question...",
+        "title": "Virtual Assistant",
+        "status": "Online",
+        "fallback": "Sorry, I didn't understand. You can ask about: experience, technologies, projects (STAR 4, Portfolio), AdOps, automations, Angular, backend, career or contact.",
+        "intents": {
+            "who": {
+                "suggestion": "Did you mean: 'Who is Jhonatas Rocha?'",
+                "answer": "Jhonatas Rocha is a full-stack developer with 4 years of experience, specialized in Angular, Node.js, NestJS and Java Spring. Works in modern web development, AdOps and automations."
+            },
+            "experience": {
+                "suggestion": "Did you mean: 'How much experience does Jhonatas have?'",
+                "answer": "He has 4 years of professional experience, having worked at Locaweb (2 years), Trevisan (6 months) and currently at DGMAX Interactive (1 year and 9 months)."
+            },
+            "personality": {
+                "suggestion": "Did you mean: 'What is Jhonatas' personality like?'",
+                "answer": "Jhonatas is focused, direct, curious and likes to solve complex problems. Has a practical profile and learns fast."
+            },
+            "goals": {
+                "suggestion": "Did you mean: 'What are Jhonatas' professional goals?'",
+                "answer": "Jhonatas seeks to evolve as a full-stack architect, improve English fluency and participate in international projects."
+            },
+            "projects": {
+                "suggestion": "Did you mean: 'What projects has Jhonatas done?'",
+                "answer": "He developed the STAR 4 Engineering website (Next.js + SEO), this full-stack portfolio (Next.js + Java Spring), tools for AdOps, advanced Discord bots and business applications with Angular."
+            },
+            "star4": {
+                "suggestion": "Did you mean: 'What is the STAR 4 Engineering project?'",
+                "answer": "STAR 4 Engineering is a modern institutional website developed with Next.js 14, TypeScript and Tailwind CSS. It has responsive design, complete SEO optimization, Google Analytics integration and functional contact form. It's in production at star4engenharia.com.br."
+            },
+            "portfolio": {
+                "suggestion": "Did you mean: 'How was this portfolio made?'",
+                "answer": "This portfolio is a full-stack application with frontend in Next.js 14 (TypeScript, Tailwind, Framer Motion) and backend in Java Spring Boot with PostgreSQL. It has cinematic design, intelligent chatbot, functional contact form, blog and interactive sections."
+            },
+            "technologies": {
+                "suggestion": "Did you mean: 'What technologies were used in this portfolio?'",
+                "answer": "Frontend: Next.js 14, TypeScript, Tailwind CSS, Framer Motion. Backend: Java 17, Spring Boot 3.2.3, PostgreSQL. Features: Scroll snap, smooth animations, chatbot with fuzzy matching, form integrated with backend."
+            },
+            "adops": {
+                "suggestion": "Did you mean: 'What is Jhonatas' experience in AdOps?'",
+                "answer": "He creates internal tools for automation, ID cancellation, data conversion and process optimization."
+            },
+            "automations": {
+                "suggestion": "Did you mean: 'Does Jhonatas work with automations?'",
+                "answer": "He creates automations for AdOps, Discord bots, data scraping, internal integrations and backend routines."
+            },
+            "angular": {
+                "suggestion": "Did you mean: 'What Angular skills does Jhonatas have?'",
+                "answer": "He masters Angular, RxJS, NgRx, modular architecture, module federation, lazy-loading, design systems and performance."
+            },
+            "backend": {
+                "suggestion": "Did you mean: 'What backend skills does Jhonatas have?'",
+                "answer": "He masters Node.js, NestJS, Java Spring, REST API creation, authentication, validation, testing and high-performance structures."
+            },
+            "career": {
+                "suggestion": "Did you mean: 'What is Jhonatas' career like?'",
+                "answer": "His career is focused on full-stack development, automations, AdOps and creating efficient systems."
+            },
+            "portfolioGeneral": {
+                "suggestion": "Did you mean: 'What's in Jhonatas' portfolio?'",
+                "answer": "His portfolio includes STAR 4 Engineering (institutional website), this full-stack portfolio, Discord bots, internal tools, dashboards and enterprise Angular applications."
+            },
+            "routine": {
+                "suggestion": "Did you mean: 'What is Jhonatas' routine like?'",
+                "answer": "His routine involves development, daily English study, technical improvement and physical training."
+            },
+            "bots": {
+                "suggestion": "Did you mean: 'What specific bots has Jhonatas made?'",
+                "answer": "Jhonatas has developed bots with manual verification, tickets, daily rankings, website scraping, player monitoring and advanced automations."
+            },
+            "contact": {
+                "suggestion": "Did you mean: 'How to contact Jhonatas?'",
+                "answer": "You can get in touch through the form on this site, via GitHub (Jhoony-Rocha) or LinkedIn (jhonatas-rocha)."
+            },
+            "dgmax": {
+                "suggestion": "Did you mean: 'What does Jhonatas do at DGMAX?'",
+                "answer": "At DGMAX Interactive (1 year and 9 months), he works as a full-stack Development Analyst focused on Angular, RxJS, NgRx, micro frontends, Node.js, NestJS, Java Spring and creating tools for AdOps."
+            }
+        }
+    },
+    "language": {
+        "select": "Choose your path / Escolha seu caminho",
+        "pt": {
+            "name": "Português",
+            "description": "Brazilian Portuguese Version",
+            "flag": "🇧🇷 PT-BR"
+        },
+        "en": {
+            "name": "English",
+            "description": "English Version",
+            "flag": "🇺🇸 EN-US"
+        },
+        "footer": "Full-Stack Developer • Angular • Node.js • Java Spring"
+    }
+}
