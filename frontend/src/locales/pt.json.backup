@@ -1,0 +1,304 @@
+{
+    "nav": {
+        "home": "Início",
+        "about": "Sobre",
+        "skills": "Habilidades",
+        "experience": "Experiência",
+        "education": "Educação",
+        "certifications": "Certificações",
+        "projects": "Projetos",
+        "blog": "Blog",
+        "contact": "Contato"
+    },
+    "hero": {
+        "badge": "Desenvolvedor Fullstack",
+        "name": "Jhonatas Rocha",
+        "tagline": "Transformando ideias em soluções digitais escaláveis e inovadoras",
+        "cta": {
+            "contact": "Entre em Contato",
+            "cv": "Download CV"
+        }
+    },
+    "about": {
+        "title": "Sobre",
+        "subtitle": "Mim",
+        "description1": "Atualmente, sou Analista de Desenvolvimento na DGMAX Interactive, onde contribuo para o desenvolvimento de APIs RESTful e implementação de arquitetura de microsserviços utilizando Spring WebFlux e R2DBC Repository.",
+        "description2": "O foco do meu trabalho está na otimização de processos voltados para plataformas fintech, assegurando escalabilidade e baixa latência.",
+        "description3": "Estou cursando Bacharelado em Ciência da Computação na UNINOVE, com previsão de conclusão em dezembro de 2025. Minhas competências incluem o uso de Angular para interfaces dinâmicas e Docker para otimização de infraestrutura, além de um interesse contínuo em soluções tecnológicas escaláveis e inovadoras.",
+        "stats": {
+            "experience": "Anos de Experiência",
+            "projects": "Projetos Concluídos"
+        }
+    },
+    "skills": {
+        "title": "Tecnologias &",
+        "subtitle": "Ferramentas",
+        "levels": {
+            "advanced": "Avançado",
+            "intermediate": "Intermediário"
+        }
+    },
+    "experience": {
+        "title": "Experiência",
+        "subtitle": "Profissional",
+        "companies": {
+            "dgmax": {
+                "role": "Analista de Desenvolvimento",
+                "period": "Mar 2024 - Presente · 1 ano e 9 meses",
+                "description": "Desenvolvimento de APIs RESTful e implementação de arquitetura de microsserviços utilizando Spring WebFlux e R2DBC Repository. Foco na otimização de processos para plataformas fintech, assegurando escalabilidade e baixa latência."
+            },
+            "trevisan": {
+                "role": "Assistente de Suporte de TI",
+                "period": "Mar 2023 - Ago 2023 · 6 meses",
+                "description": "Administração e manutenção de sistemas operacionais Windows e Linux, garantindo segurança e estabilidade. Suporte técnico de hardware e software, solucionando problemas e otimizando a infraestrutura de TI."
+            },
+            "locaweb": {
+                "role": "Analista de Suporte",
+                "period": "Jul 2020 - Jun 2022 · 2 anos",
+                "articles": {
+                    "api": {
+                        "title": "Otimizando APIs com Spring WebFlux",
+                        "summary": "Como utilizar programação reativa para criar APIs de alta performance e baixa latência para fintechs.",
+                        "category": "Backend"
+                    },
+                    "microservices": {
+                        "title": "Arquitetura de Microsserviços Escalável",
+                        "summary": "Práticas essenciais para implementar microsserviços robustos utilizando Spring Boot e Docker.",
+                        "category": "Arquitetura"
+                    },
+                    "journey": {
+                        "title": "Performance no Frontend com Angular",
+                        "summary": "Estratégias avançadas de otimização, lazy loading e gerenciamento de estado com NgRx.",
+                        "category": "Frontend"
+                    }
+                }
+            },
+            "projects": {
+                "title": "Projetos em",
+                "subtitle": "Destaque",
+                "viewDetails": "Ver Detalhes",
+                "viewLive": "Ver Projeto Online",
+                "viewGithub": "Ver no GitHub",
+                "aboutProject": "Sobre o Projeto",
+                "features": "Principais Funcionalidades",
+                "technologies": "Tecnologias Utilizadas",
+                "challenges": "Desafios",
+                "solutions": "Soluções",
+                "items": {
+                    "star4": {
+                        "title": "STAR 4 Engenharia",
+                        "description": "Website institucional moderno com Next.js, design responsivo e otimizado para SEO",
+                        "fullDescription": "Website institucional completo desenvolvido para a STAR 4 Engenharia, uma empresa especializada em soluções de engenharia. O projeto foi construído com foco em performance, SEO e experiência do usuário, utilizando as mais modernas tecnologias web.",
+                        "features": [
+                            "Design responsivo e mobile-first",
+                            "Otimização SEO completa com meta tags e sitemap",
+                            "Integração com Google Analytics para métricas",
+                            "Formulário de contato funcional com validação",
+                            "Carregamento otimizado de imagens",
+                            "Performance score 95+ no Lighthouse"
+                        ],
+                        "challenges": "Criar um site institucional que transmitisse profissionalismo e confiança, com excelente performance e SEO para melhor posicionamento nos mecanismos de busca.",
+                        "solutions": "Utilizei Next.js 14 com App Router para SSR e SSG, implementei otimizações de imagem automáticas, configurei meta tags dinâmicas e integrei Google Analytics para tracking de conversões.",
+                        "screenshots": [
+                            "https://placehold.co/1200x630/0891b2/ffffff?text=STAR+4+Home",
+                            "https://placehold.co/1200x630/0891b2/ffffff?text=STAR+4+Services",
+                            "https://placehold.co/1200x630/0891b2/ffffff?text=STAR+4+Contact"
+                        ],
+                        "liveUrl": "https://star4engenharia.com.br",
+                        "githubUrl": "",
+                        "technologies": {
+                            "frontend": [
+                                "Next.js 14",
+                                "TypeScript",
+                                "Tailwind CSS",
+                                "Framer Motion"
+                            ],
+                            "backend": [],
+                            "devops": [
+                                "Vercel",
+                                "Google Analytics"
+                            ]
+                        },
+                        "cta": "Ver Projeto"
+                    },
+                    "portfolio": {
+                        "title": "Portfolio Fullstack",
+                        "description": "Portfólio interativo com experiência cinematográfica e backend Java Spring Boot",
+                        "fullDescription": "Portfólio pessoal desenvolvido como uma aplicação full-stack completa, combinando um frontend moderno e interativo com Next.js e um backend robusto em Java Spring Boot. O projeto demonstra habilidades em ambas as stacks e inclui funcionalidades avançadas como chatbot inteligente e sistema de blog.",
+                        "features": [
+                            "Design cinematográfico com animações suaves",
+                            "Chatbot inteligente com fuzzy matching",
+                            "Sistema de blog com páginas dinâmicas",
+                            "Formulário de contato integrado ao backend",
+                            "Suporte a múltiplos idiomas (PT/EN)",
+                            "Modo claro/escuro com persistência",
+                            "Seção de certificações com verificação"
+                        ],
+                        "challenges": "Criar um portfólio que se destacasse visualmente enquanto demonstrava habilidades técnicas avançadas em frontend e backend, com foco em UX e performance.",
+                        "solutions": "Implementei um design único com scroll snap e animações em Framer Motion, desenvolvi um chatbot com lógica de correspondência fuzzy, integrei backend Java Spring Boot para o formulário de contato e criei um sistema de blog escalável.",
+                        "screenshots": [
+                            "https://placehold.co/1200x630/0891b2/ffffff?text=Portfolio+Hero",
+                            "https://placehold.co/1200x630/0891b2/ffffff?text=Portfolio+Projects",
+                            "https://placehold.co/1200x630/0891b2/ffffff?text=Portfolio+Blog"
+                        ],
+                        "liveUrl": "",
+                        "githubUrl": "https://github.com/Jhoony-Rocha/portfolio-fullstack",
+                        "technologies": {
+                            "frontend": [
+                                "Next.js 14",
+                                "TypeScript",
+                                "Tailwind CSS",
+                                "Framer Motion"
+                            ],
+                            "backend": [
+                                "Java 17",
+                                "Spring Boot 3.2",
+                                "PostgreSQL"
+                            ],
+                            "devops": [
+                                "Docker",
+                                "CI/CD",
+                                "Vercel"
+                            ]
+                        }
+                    }
+                }
+            },
+            "testimonials": {
+                "title": "O que dizem",
+                "subtitle": "Sobre Mim",
+                "items": [
+                    {
+                        "name": "Sarah Johnson",
+                        "role": "Gerente de Produto",
+                        "company": "TechCorp",
+                        "image": "https://randomuser.me/api/portraits/women/44.jpg",
+                        "content": "Jhonatas é um desenvolvedor excepcional. Sua atenção aos detalhes e capacidade de resolver problemas complexos é impressionante."
+                    },
+                    {
+                        "name": "Michael Chen",
+                        "role": "CTO",
+                        "company": "StartupX",
+                        "image": "https://randomuser.me/api/portraits/men/32.jpg",
+                        "content": "Trabalhar com Jhonatas foi um prazer. Ele entregou o projeto antes do prazo e com qualidade de código acima das expectativas."
+                    },
+                    {
+                        "name": "Emily Davis",
+                        "role": "Designer",
+                        "company": "CreativeStudio",
+                        "image": "https://randomuser.me/api/portraits/women/68.jpg",
+                        "content": "Jhonatas tem um ótimo olho para design. Ele conseguiu traduzir nossos mockups em uma interface pixel-perfect."
+                    }
+                ]
+            },
+            "contact": {
+                "title": "Vamos Conversar",
+                "subtitle": "Contato",
+                "description": "Tem um projeto em mente ou apenas quer dar um oi? Envie uma mensagem!",
+                "footer": "© 2025 Jhonatas Rocha. Todos os direitos reservados.",
+                "namePlaceholder": "Seu nome",
+                "emailLabel": "Email",
+                "emailPlaceholder": "seu@email.com",
+                "messageLabel": "Mensagem",
+                "messagePlaceholder": "Sua mensagem...",
+                "submit": "Enviar Mensagem",
+                "sending": "Enviando...",
+                "success": "Mensagem enviada com sucesso! Entrarei em contato em breve.",
+                "error": "Erro ao enviar mensagem. Tente novamente."
+            },
+            "chatbot": {
+                "greeting": "Olá! 👋 Sou o assistente virtual do Jhonatas. Pergunte sobre experiência, tecnologias, projetos ou qualquer coisa!",
+                "placeholder": "Digite sua pergunta...",
+                "title": "Assistente Virtual",
+                "status": "Online",
+                "fallback": "Desculpe, não entendi. Você pode perguntar sobre: experiência, tecnologias, projetos (STAR 4, Portfolio), AdOps, automações, Angular, backend, carreira ou contato.",
+                "intents": {
+                    "who": {
+                        "suggestion": "Você quis dizer: 'Quem é Jhonatas Rocha?'",
+                        "answer": "Jhonatas Rocha é um desenvolvedor full-stack com 4 anos de experiência, especializado em Angular, Node.js, NestJS e Java Spring. Atua em desenvolvimento web moderno, AdOps e automações."
+                    },
+                    "experience": {
+                        "suggestion": "Você quis dizer: 'Quanto tempo de experiência o Jhonatas tem?'",
+                        "answer": "Ele tem 4 anos de experiência profissional, tendo trabalhado na Locaweb (2 anos), Trevisan (6 meses) e atualmente na DGMAX Interactive (1 ano e 9 meses)."
+                    },
+                    "personality": {
+                        "suggestion": "Você quis dizer: 'Como é a personalidade do Jhonatas?'",
+                        "answer": "Jhonatas é focado, direto, curioso e gosta de resolver problemas complexos. Tem perfil prático e aprende rápido."
+                    },
+                    "goals": {
+                        "suggestion": "Você quis dizer: 'Quais são os objetivos profissionais do Jhonatas?'",
+                        "answer": "Jhonatas busca evoluir como arquiteto full-stack, melhorar fluência em inglês e participar de projetos internacionais."
+                    },
+                    "projects": {
+                        "suggestion": "Você quis dizer: 'Quais projetos o Jhonatas já fez?'",
+                        "answer": "Ele desenvolveu o site STAR 4 Engenharia (Next.js + SEO), este portfólio full-stack (Next.js + Java Spring), ferramentas para AdOps, bots Discord avançados e aplicações empresariais com Angular."
+                    },
+                    "star4": {
+                        "suggestion": "Você quis dizer: 'O que é o projeto STAR 4 Engenharia?'",
+                        "answer": "STAR 4 Engenharia é um website institucional moderno desenvolvido com Next.js 14, TypeScript e Tailwind CSS. Possui design responsivo, otimização SEO completa, integração com Google Analytics e formulário de contato funcional. Está em produção em star4engenharia.com.br."
+                    },
+                    "portfolio": {
+                        "suggestion": "Você quis dizer: 'Como foi feito este portfólio?'",
+                        "answer": "Este portfólio é uma aplicação full-stack com frontend em Next.js 14 (TypeScript, Tailwind, Framer Motion) e backend em Java Spring Boot com PostgreSQL. Possui design cinematográfico, chatbot inteligente, formulário de contato funcional, blog e seções interativas."
+                    },
+                    "technologies": {
+                        "suggestion": "Você quis dizer: 'Quais tecnologias foram usadas neste portfólio?'",
+                        "answer": "Frontend: Next.js 14, TypeScript, Tailwind CSS, Framer Motion. Backend: Java 17, Spring Boot 3.2.3, PostgreSQL. Features: Scroll snap, animações suaves, chatbot com fuzzy matching, formulário integrado ao backend."
+                    },
+                    "adops": {
+                        "suggestion": "Você quis dizer: 'Qual a experiência do Jhonatas em AdOps?'",
+                        "answer": "Ele cria ferramentas internas para automação, cancelamento de IDs, conversão de dados e otimização de processos."
+                    },
+                    "automations": {
+                        "suggestion": "Você quis dizer: 'O Jhonatas trabalha com automações?'",
+                        "answer": "Ele cria automações para AdOps, bots de Discord, scraping de dados, integrações internas e rotinas de backend."
+                    },
+                    "angular": {
+                        "suggestion": "Você quis dizer: 'Quais habilidades o Jhonatas tem em Angular?'",
+                        "answer": "Ele domina Angular, RxJS, NgRx, arquitetura modular, module federation, lazy-loading, design systems e performance."
+                    },
+                    "backend": {
+                        "suggestion": "Você quis dizer: 'Quais habilidades backend o Jhonatas tem?'",
+                        "answer": "Ele domina Node.js, NestJS, Java Spring, criação de APIs REST, autenticação, validação, testes e estruturas de alta performance."
+                    },
+                    "career": {
+                        "suggestion": "Você quis dizer: 'Como é a carreira do Jhonatas?'",
+                        "answer": "A carreira dele é focada em desenvolvimento full-stack, automações, AdOps e criação de sistemas eficientes."
+                    },
+                    "portfolioGeneral": {
+                        "suggestion": "Você quis dizer: 'O que tem no portfólio do Jhonatas?'",
+                        "answer": "O portfólio dele inclui STAR 4 Engenharia (site institucional), este portfólio full-stack, bots de Discord, ferramentas internas, dashboards e aplicações Angular empresariais."
+                    },
+                    "routine": {
+                        "suggestion": "Você quis dizer: 'Qual é a rotina do Jhonatas?'",
+                        "answer": "A rotina dele envolve desenvolvimento, estudo diário de inglês, aperfeiçoamento técnico e treino físico."
+                    },
+                    "bots": {
+                        "suggestion": "Você quis dizer: 'Que bots específicos o Jhonatas já fez?'",
+                        "answer": "Jhonatas já desenvolveu bots com verificação manual, tickets, rankings diários, scraping de sites, monitoramento de jogadores e automações avançadas."
+                    },
+                    "contact": {
+                        "suggestion": "Você quis dizer: 'Como entrar em contato com o Jhonatas?'",
+                        "answer": "Você pode entrar em contato através do formulário neste site, pelo GitHub (Jhoony-Rocha) ou pelo LinkedIn (jhonatas-rocha)."
+                    },
+                    "dgmax": {
+                        "suggestion": "Você quis dizer: 'O que o Jhonatas faz na DGMAX?'",
+                        "answer": "Na DGMAX Interactive (1 ano e 9 meses), ele atua como Analista de Desenvolvimento full-stack com foco em Angular, RxJS, NgRx, micro frontends, Node.js, NestJS, Java Spring e criação de ferramentas para AdOps."
+                    }
+                }
+            },
+            "language": {
+                "select": "Escolha seu caminho / Choose your path",
+                "pt": {
+                    "name": "Português",
+                    "description": "Versão em Português do Brasil",
+                    "flag": "🇧🇷 PT-BR"
+                },
+                "en": {
+                    "name": "English",
+                    "description": "English Version",
+                    "flag": "🇺🇸 EN-US"
+                },
+                "footer": "Full-Stack Developer • Angular • Node.js • Java Spring"
+            }
+        }

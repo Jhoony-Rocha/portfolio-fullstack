@@ -8,42 +8,21 @@ export default function CertificationsSection() {
     const { t } = useI18n();
 
     // Check if certifications exist in translations
-    if (!t.certifications) {
+    if (!t.certifications || !t.certifications.items || t.certifications.items.length === 0) {
         return null;
     }
 
-    const certifications = [
-        {
-            id: "aws-cloud-practitioner",
-            name: t.certifications.items.awsCloudPractitioner?.name || "AWS Certified Cloud Practitioner",
-            issuer: t.certifications.items.awsCloudPractitioner?.issuer || "Amazon Web Services",
-            date: t.certifications.items.awsCloudPractitioner?.date || "2024",
-            credentialId: t.certifications.items.awsCloudPractitioner?.credentialId,
-            verificationUrl: t.certifications.items.awsCloudPractitioner?.verificationUrl,
-            logo: "☁️",
-            color: "from-orange-500 to-yellow-500"
-        },
-        {
-            id: "google-analytics",
-            name: t.certifications.items.googleAnalytics?.name || "Google Analytics Certification",
-            issuer: t.certifications.items.googleAnalytics?.issuer || "Google",
-            date: t.certifications.items.googleAnalytics?.date || "2024",
-            credentialId: t.certifications.items.googleAnalytics?.credentialId,
-            verificationUrl: t.certifications.items.googleAnalytics?.verificationUrl,
-            logo: "📊",
-            color: "from-blue-500 to-cyan-500"
-        },
-        {
-            id: "docker",
-            name: t.certifications.items.docker?.name || "Docker Essentials",
-            issuer: t.certifications.items.docker?.issuer || "Docker",
-            date: t.certifications.items.docker?.date || "2023",
-            credentialId: t.certifications.items.docker?.credentialId,
-            verificationUrl: t.certifications.items.docker?.verificationUrl,
-            logo: "🐳",
-            color: "from-blue-600 to-blue-400"
-        }
-    ];
+    // Map certifications from JSON with default logos and colors
+    const certifications = t.certifications.items.map((cert, index) => ({
+        id: `cert-${index}`,
+        name: cert.name,
+        issuer: cert.issuer,
+        date: cert.date,
+        credentialId: cert.credentialId,
+        verificationUrl: cert.verifyUrl,
+        logo: "🏆", // Default logo for all certifications
+        color: "from-cyan-500 to-blue-500" // Default color gradient
+    }));
 
     return (
         <section id="certifications" className="relative min-h-screen snap-start bg-background py-20">

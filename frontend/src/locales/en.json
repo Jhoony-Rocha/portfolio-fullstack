@@ -7,7 +7,6 @@
         "education": "Education",
         "certifications": "Certifications",
         "projects": "Projects",
-        "blog": "Blog",
         "contact": "Contact"
     },
     "hero": {
@@ -71,56 +70,18 @@
         }
     },
     "certifications": {
-        "badge": "Certifications",
-        "title": "Certifications &",
-        "subtitle": "Achievements",
+        "title": "Professional",
+        "subtitle": "Certifications",
         "verify": "Verify Credential",
-        "items": {
-            "awsCloudPractitioner": {
-                "name": "AWS Certified Cloud Practitioner",
-                "issuer": "Amazon Web Services",
-                "date": "2024",
-                "credentialId": "AWS-CCP-2024",
-                "verificationUrl": "https://aws.amazon.com/verification"
-            },
-            "googleAnalytics": {
-                "name": "Google Analytics Certification",
-                "issuer": "Google",
-                "date": "2024",
-                "credentialId": "GA-2024",
-                "verificationUrl": "https://skillshop.exceedlms.com/student/catalog"
-            },
-            "docker": {
-                "name": "Docker Essentials",
-                "issuer": "Docker",
-                "date": "2023",
-                "credentialId": "DOCKER-2023",
-                "verificationUrl": "https://www.docker.com/certification"
+        "items": [
+            {
+                "name": "Scrum Foundation Professional Certificate SFPC",
+                "issuer": "Certiprof",
+                "date": "Oct 2022",
+                "credentialId": "80269595",
+                "verifyUrl": "https://www.credly.com/badges/d0b9fa9e-f9fb-461b-8277-a7f47e40b748"
             }
-        }
-    },
-    "blog": {
-        "title": "Blog &",
-        "subtitle": "Articles",
-        "cta": "View All Articles",
-        "readTime": "min read",
-        "articles": {
-            "api": {
-                "title": "Optimizing APIs with Spring WebFlux",
-                "summary": "How to use reactive programming to build high-performance, low-latency APIs for fintechs.",
-                "category": "Backend"
-            },
-            "microservices": {
-                "title": "Scalable Microservices Architecture",
-                "summary": "Essential practices for implementing robust microservices using Spring Boot and Docker.",
-                "category": "Architecture"
-            },
-            "journey": {
-                "title": "Frontend Performance with Angular",
-                "summary": "Advanced optimization strategies, lazy loading, and state management with NgRx.",
-                "category": "Frontend"
-            }
-        }
+        ]
     },
     "projects": {
         "title": "Featured",
@@ -206,6 +167,7 @@
                     ],
                     "devops": [
                         "Docker",
+                        "CI/CD",
                         "Vercel"
                     ]
                 }
@@ -213,22 +175,19 @@
         }
     },
     "contact": {
-        "title": "Let's Create Something",
-        "subtitle": "Amazing Together?",
-        "description": "Fill out the form below or get in touch via social media",
-        "form": {
-            "nameLabel": "Name",
-            "namePlaceholder": "Your Name",
-            "emailLabel": "Email",
-            "emailPlaceholder": "your@email.com",
-            "messageLabel": "Message",
-            "messagePlaceholder": "Your Message...",
-            "submit": "Send Message",
-            "sending": "Sending...",
-            "success": "Message sent successfully! I'll get back to you soon.",
-            "error": "Error sending message. Please try again."
-        },
-        "footer": "© 2025 Jhonatas Rocha. All rights reserved."
+        "title": "Let's Talk",
+        "subtitle": "Contact",
+        "description": "Have a project in mind or just want to say hi? Send me a message!",
+        "footer": "© 2025 Jhonatas Rocha. All rights reserved.",
+        "namePlaceholder": "Your Name",
+        "emailLabel": "Email",
+        "emailPlaceholder": "your@email.com",
+        "messageLabel": "Message",
+        "messagePlaceholder": "Your Message...",
+        "submit": "Send Message",
+        "sending": "Sending...",
+        "success": "Message sent successfully! I'll get back to you soon.",
+        "error": "Error sending message. Please try again."
     },
     "chatbot": {
         "greeting": "Hello! 👋 I'm Jhonatas' virtual assistant. Ask me about experience, technologies, projects or anything!",
@@ -278,51 +237,21 @@
                 "answer": "He creates automations for AdOps, Discord bots, data scraping, internal integrations and backend routines."
             },
             "angular": {
-                "suggestion": "Did you mean: 'What Angular skills does Jhonatas have?'",
-                "answer": "He masters Angular, RxJS, NgRx, modular architecture, module federation, lazy-loading, design systems and performance."
+                "suggestion": "Did you mean: 'What is Jhonatas' experience with Angular?'",
+                "answer": "He has advanced experience with Angular, RxJS and NgRx, creating dynamic and reactive interfaces for business applications."
             },
             "backend": {
-                "suggestion": "Did you mean: 'What backend skills does Jhonatas have?'",
-                "answer": "He masters Node.js, NestJS, Java Spring, REST API creation, authentication, validation, testing and high-performance structures."
+                "suggestion": "Did you mean: 'What backend technologies does Jhonatas use?'",
+                "answer": "He works with Node.js, NestJS, Java Spring Boot, PostgreSQL, Docker and microservices architecture."
             },
             "career": {
-                "suggestion": "Did you mean: 'What is Jhonatas' career like?'",
-                "answer": "His career is focused on full-stack development, automations, AdOps and creating efficient systems."
-            },
-            "portfolioGeneral": {
-                "suggestion": "Did you mean: 'What's in Jhonatas' portfolio?'",
-                "answer": "His portfolio includes STAR 4 Engineering (institutional website), this full-stack portfolio, Discord bots, internal tools, dashboards and enterprise Angular applications."
-            },
-            "routine": {
-                "suggestion": "Did you mean: 'What is Jhonatas' routine like?'",
-                "answer": "His routine involves development, daily English study, technical improvement and physical training."
-            },
-            "bots": {
-                "suggestion": "Did you mean: 'What specific bots has Jhonatas made?'",
-                "answer": "Jhonatas has developed bots with manual verification, tickets, daily rankings, website scraping, player monitoring and advanced automations."
+                "suggestion": "Did you mean: 'What is Jhonatas' career path?'",
+                "answer": "He started in technical support at Locaweb, moved to IT at Trevisan and is currently a Development Analyst at DGMAX Interactive, working with fintech."
             },
             "contact": {
                 "suggestion": "Did you mean: 'How to contact Jhonatas?'",
-                "answer": "You can get in touch through the form on this site, via GitHub (Jhoony-Rocha) or LinkedIn (jhonatas-rocha)."
-            },
-            "dgmax": {
-                "suggestion": "Did you mean: 'What does Jhonatas do at DGMAX?'",
-                "answer": "At DGMAX Interactive (1 year and 9 months), he works as a full-stack Development Analyst focused on Angular, RxJS, NgRx, micro frontends, Node.js, NestJS, Java Spring and creating tools for AdOps."
+                "answer": "You can contact him via the contact form on this page, LinkedIn (linkedin.com/in/jhonatas-rocha) or GitHub (github.com/Jhoony-Rocha)."
             }
         }
-    },
-    "language": {
-        "select": "Choose your path / Escolha seu caminho",
-        "pt": {
-            "name": "Português",
-            "description": "Brazilian Portuguese Version",
-            "flag": "🇧🇷 PT-BR"
-        },
-        "en": {
-            "name": "English",
-            "description": "English Version",
-            "flag": "🇺🇸 EN-US"
-        },
-        "footer": "Full-Stack Developer • Angular • Node.js • Java Spring"
     }
 }

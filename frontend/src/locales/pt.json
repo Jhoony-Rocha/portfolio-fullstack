@@ -7,7 +7,6 @@
         "education": "Educação",
         "certifications": "Certificações",
         "projects": "Projetos",
-        "blog": "Blog",
         "contact": "Contato"
     },
     "hero": {
@@ -71,56 +70,18 @@
         }
     },
     "certifications": {
-        "badge": "Certificações",
-        "title": "Certificações &",
-        "subtitle": "Conquistas",
+        "title": "Certificações",
+        "subtitle": "Profissionais",
         "verify": "Verificar Credencial",
-        "items": {
-            "awsCloudPractitioner": {
-                "name": "AWS Certified Cloud Practitioner",
-                "issuer": "Amazon Web Services",
-                "date": "2024",
-                "credentialId": "AWS-CCP-2024",
-                "verificationUrl": "https://aws.amazon.com/verification"
-            },
-            "googleAnalytics": {
-                "name": "Certificação Google Analytics",
-                "issuer": "Google",
-                "date": "2024",
-                "credentialId": "GA-2024",
-                "verificationUrl": "https://skillshop.exceedlms.com/student/catalog"
-            },
-            "docker": {
-                "name": "Docker Essentials",
-                "issuer": "Docker",
-                "date": "2023",
-                "credentialId": "DOCKER-2023",
-                "verificationUrl": "https://www.docker.com/certification"
+        "items": [
+            {
+                "name": "Scrum Foundation Professional Certificate SFPC",
+                "issuer": "Certiprof",
+                "date": "Out 2022",
+                "credentialId": "80269595",
+                "verifyUrl": "https://www.credly.com/badges/d0b9fa9e-f9fb-461b-8277-a7f47e40b748"
             }
-        }
-    },
-    "blog": {
-        "title": "Blog &",
-        "subtitle": "Artigos",
-        "cta": "Ver Todos os Artigos",
-        "readTime": "min de leitura",
-        "articles": {
-            "api": {
-                "title": "Otimizando APIs com Spring WebFlux",
-                "summary": "Como utilizar programação reativa para criar APIs de alta performance e baixa latência para fintechs.",
-                "category": "Backend"
-            },
-            "microservices": {
-                "title": "Arquitetura de Microsserviços Escalável",
-                "summary": "Práticas essenciais para implementar microsserviços robustos utilizando Spring Boot e Docker.",
-                "category": "Arquitetura"
-            },
-            "journey": {
-                "title": "Performance no Frontend com Angular",
-                "summary": "Estratégias avançadas de otimização, lazy loading e gerenciamento de estado com NgRx.",
-                "category": "Frontend"
-            }
-        }
+        ]
     },
     "projects": {
         "title": "Projetos em",
@@ -206,6 +167,7 @@
                     ],
                     "devops": [
                         "Docker",
+                        "CI/CD",
                         "Vercel"
                     ]
                 }
@@ -213,22 +175,19 @@
         }
     },
     "contact": {
-        "title": "Vamos Criar Algo",
-        "subtitle": "Incrível Juntos?",
-        "description": "Preencha o formulário abaixo ou entre em contato pelas redes sociais",
-        "form": {
-            "nameLabel": "Nome",
-            "namePlaceholder": "Seu nome",
-            "emailLabel": "Email",
-            "emailPlaceholder": "seu@email.com",
-            "messageLabel": "Mensagem",
-            "messagePlaceholder": "Sua mensagem...",
-            "submit": "Enviar Mensagem",
-            "sending": "Enviando...",
-            "success": "Mensagem enviada com sucesso! Entrarei em contato em breve.",
-            "error": "Erro ao enviar mensagem. Tente novamente."
-        },
-        "footer": "© 2025 Jhonatas Rocha. Todos os direitos reservados."
+        "title": "Vamos Conversar",
+        "subtitle": "Contato",
+        "description": "Tem um projeto em mente ou apenas quer dar um oi? Envie uma mensagem!",
+        "footer": "© 2025 Jhonatas Rocha. Todos os direitos reservados.",
+        "namePlaceholder": "Seu nome",
+        "emailLabel": "Email",
+        "emailPlaceholder": "seu@email.com",
+        "messageLabel": "Mensagem",
+        "messagePlaceholder": "Sua mensagem...",
+        "submit": "Enviar Mensagem",
+        "sending": "Enviando...",
+        "success": "Mensagem enviada com sucesso! Entrarei em contato em breve.",
+        "error": "Erro ao enviar mensagem. Tente novamente."
     },
     "chatbot": {
         "greeting": "Olá! 👋 Sou o assistente virtual do Jhonatas. Pergunte sobre experiência, tecnologias, projetos ou qualquer coisa!",
@@ -278,51 +237,21 @@
                 "answer": "Ele cria automações para AdOps, bots de Discord, scraping de dados, integrações internas e rotinas de backend."
             },
             "angular": {
-                "suggestion": "Você quis dizer: 'Quais habilidades o Jhonatas tem em Angular?'",
-                "answer": "Ele domina Angular, RxJS, NgRx, arquitetura modular, module federation, lazy-loading, design systems e performance."
+                "suggestion": "Você quis dizer: 'Qual a experiência do Jhonatas com Angular?'",
+                "answer": "Ele tem experiência avançada com Angular, RxJS e NgRx, criando interfaces dinâmicas e reativas para aplicações empresariais."
             },
             "backend": {
-                "suggestion": "Você quis dizer: 'Quais habilidades backend o Jhonatas tem?'",
-                "answer": "Ele domina Node.js, NestJS, Java Spring, criação de APIs REST, autenticação, validação, testes e estruturas de alta performance."
+                "suggestion": "Você quis dizer: 'Quais tecnologias backend o Jhonatas usa?'",
+                "answer": "Ele trabalha com Node.js, NestJS, Java Spring Boot, PostgreSQL, Docker e arquitetura de microsserviços."
             },
             "career": {
-                "suggestion": "Você quis dizer: 'Como é a carreira do Jhonatas?'",
-                "answer": "A carreira dele é focada em desenvolvimento full-stack, automações, AdOps e criação de sistemas eficientes."
-            },
-            "portfolioGeneral": {
-                "suggestion": "Você quis dizer: 'O que tem no portfólio do Jhonatas?'",
-                "answer": "O portfólio dele inclui STAR 4 Engenharia (site institucional), este portfólio full-stack, bots de Discord, ferramentas internas, dashboards e aplicações Angular empresariais."
-            },
-            "routine": {
-                "suggestion": "Você quis dizer: 'Qual é a rotina do Jhonatas?'",
-                "answer": "A rotina dele envolve desenvolvimento, estudo diário de inglês, aperfeiçoamento técnico e treino físico."
-            },
-            "bots": {
-                "suggestion": "Você quis dizer: 'Que bots específicos o Jhonatas já fez?'",
-                "answer": "Jhonatas já desenvolveu bots com verificação manual, tickets, rankings diários, scraping de sites, monitoramento de jogadores e automações avançadas."
+                "suggestion": "Você quis dizer: 'Qual a trajetória profissional do Jhonatas?'",
+                "answer": "Ele começou em suporte técnico na Locaweb, passou por TI na Trevisan e atualmente é Analista de Desenvolvimento na DGMAX Interactive, trabalhando com fintech."
             },
             "contact": {
                 "suggestion": "Você quis dizer: 'Como entrar em contato com o Jhonatas?'",
-                "answer": "Você pode entrar em contato através do formulário neste site, pelo GitHub (Jhoony-Rocha) ou pelo LinkedIn (jhonatas-rocha)."
-            },
-            "dgmax": {
-                "suggestion": "Você quis dizer: 'O que o Jhonatas faz na DGMAX?'",
-                "answer": "Na DGMAX Interactive (1 ano e 9 meses), ele atua como Analista de Desenvolvimento full-stack com foco em Angular, RxJS, NgRx, micro frontends, Node.js, NestJS, Java Spring e criação de ferramentas para AdOps."
+                "answer": "Você pode entrar em contato via formulário de contato desta página, LinkedIn (linkedin.com/in/jhonatas-rocha) ou GitHub (github.com/Jhoony-Rocha)."
             }
         }
-    },
-    "language": {
-        "select": "Escolha seu caminho / Choose your path",
-        "pt": {
-            "name": "Português",
-            "description": "Versão em Português do Brasil",
-            "flag": "🇧🇷 PT-BR"
-        },
-        "en": {
-            "name": "English",
-            "description": "English Version",
-            "flag": "🇺🇸 EN-US"
-        },
-        "footer": "Full-Stack Developer • Angular • Node.js • Java Spring"
     }
 }
