@@ -37,7 +37,7 @@ export default function ContactFormSection() {
             });
 
             if (!response.ok) {
-                throw new Error(t.contact.form.error);
+                throw new Error(t.contact.error);
             }
 
             setStatus("success");
@@ -48,7 +48,7 @@ export default function ContactFormSection() {
             }, 5000);
         } catch (error) {
             setStatus("error");
-            setErrorMessage(t.contact.form.error);
+            setErrorMessage(t.contact.error);
             setTimeout(() => {
                 setStatus("idle");
             }, 5000);
@@ -66,7 +66,7 @@ export default function ContactFormSection() {
             <div className="grid gap-6 md:grid-cols-2">
                 <div>
                     <label htmlFor="name" className="mb-2 block text-sm font-medium text-muted-foreground">
-                        {t.contact.form.nameLabel}
+                        {t.contact.namePlaceholder}
                     </label>
                     <input
                         type="text"
@@ -75,13 +75,13 @@ export default function ContactFormSection() {
                         value={formData.name}
                         onChange={(e) => setFormData({ ...formData, name: e.target.value })}
                         className="w-full rounded-lg border border-border bg-card/50 px-4 py-3 text-foreground placeholder-muted-foreground/50 backdrop-blur-xl transition-all focus:border-cyan-500 focus:outline-none focus:ring-2 focus:ring-cyan-500/50"
-                        placeholder={t.contact.form.namePlaceholder}
+                        placeholder={t.contact.namePlaceholder}
                     />
                 </div>
 
                 <div>
                     <label htmlFor="email" className="mb-2 block text-sm font-medium text-muted-foreground">
-                        {t.contact.form.emailLabel}
+                        {t.contact.emailLabel}
                     </label>
                     <input
                         type="email"
@@ -90,14 +90,14 @@ export default function ContactFormSection() {
                         value={formData.email}
                         onChange={(e) => setFormData({ ...formData, email: e.target.value })}
                         className="w-full rounded-lg border border-border bg-card/50 px-4 py-3 text-foreground placeholder-muted-foreground/50 backdrop-blur-xl transition-all focus:border-cyan-500 focus:outline-none focus:ring-2 focus:ring-cyan-500/50"
-                        placeholder={t.contact.form.emailPlaceholder}
+                        placeholder={t.contact.emailPlaceholder}
                     />
                 </div>
             </div>
 
             <div>
                 <label htmlFor="message" className="mb-2 block text-sm font-medium text-muted-foreground">
-                    {t.contact.form.messageLabel}
+                    {t.contact.messageLabel}
                 </label>
                 <textarea
                     id="message"
@@ -106,7 +106,7 @@ export default function ContactFormSection() {
                     value={formData.message}
                     onChange={(e) => setFormData({ ...formData, message: e.target.value })}
                     className="w-full rounded-lg border border-border bg-card/50 px-4 py-3 text-foreground placeholder-muted-foreground/50 backdrop-blur-xl transition-all focus:border-cyan-500 focus:outline-none focus:ring-2 focus:ring-cyan-500/50"
-                    placeholder={t.contact.form.messagePlaceholder}
+                    placeholder={t.contact.messagePlaceholder}
                 />
             </div>
 
@@ -118,12 +118,12 @@ export default function ContactFormSection() {
                 {status === "loading" ? (
                     <>
                         <div className="h-5 w-5 animate-spin rounded-full border-2 border-white border-t-transparent" />
-                        {t.contact.form.sending}
+                        {t.contact.sending}
                     </>
                 ) : (
                     <>
                         <Send className="h-5 w-5" />
-                        {t.contact.form.submit}
+                        {t.contact.submit}
                     </>
                 )}
             </button>
@@ -135,7 +135,7 @@ export default function ContactFormSection() {
                     className="flex items-center gap-2 rounded-lg border border-green-500/50 bg-green-500/10 px-4 py-3 text-green-400"
                 >
                     <CheckCircle className="h-5 w-5" />
-                    <p>{t.contact.form.success}</p>
+                    <p>{t.contact.success}</p>
                 </motion.div>
             )}
 

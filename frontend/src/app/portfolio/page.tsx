@@ -8,7 +8,6 @@ import EducationSection from "@/components/sections/EducationSection";
 import CertificationsSection from "@/components/sections/CertificationsSection";
 import Chatbot from "@/components/Chatbot";
 import ContactFormSection from "@/components/sections/ContactFormSection";
-import BlogSection from "@/components/sections/BlogSection";
 import Navbar from "@/components/Navbar";
 import ProjectModal from "@/components/ProjectModal";
 import LanguageToggle from "@/components/LanguageToggle";
@@ -263,10 +262,8 @@ export default function PortfolioPage() {
             {/* Scene 6: Certifications */}
             <CertificationsSection />
 
-            {/* Scene 7: Blog */}
-            <BlogSection />
 
-            {/* Scene 8: Projects */}
+            {/* Scene 7: Projects */}
             <section id="projects" className="relative flex min-h-screen items-center justify-center bg-gradient-to-b from-background via-cyan-950/10 to-background py-32" style={{ scrollSnapAlign: "start" }}>
                 <div className="max-w-6xl px-8">
                     <motion.h2
@@ -313,11 +310,10 @@ export default function PortfolioPage() {
                         ))}
                     </div>
                 </div>
-            </section >
+            </section>
 
-            {/* Scene 9: Contact */}
-            < section id="contact" className="relative flex min-h-screen items-center justify-center bg-gradient-to-b from-background via-indigo-950/10 to-background py-32" style={{ scrollSnapAlign: "start" }
-            }>
+            {/* Scene 8: Contact */}
+            <section id="contact" className="relative flex min-h-screen items-center justify-center bg-gradient-to-b from-background via-indigo-950/10 to-background py-32" style={{ scrollSnapAlign: "start" }}>
                 <div className="max-w-4xl px-8 w-full">
                     <motion.div
                         initial={{ opacity: 0, scale: 0.9 }}
